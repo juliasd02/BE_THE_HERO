@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cofre Aberto</title>
+    <link rel="stylesheet" href="cofre.css" />
+    <!-- box icons  -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER  -->
+    <header>
+        <!-- CART ICON  -->
+        <i class="bx bx-shopping-bag" id="cart-icon"></i>
+
+        <!-- CART  -->
+        <div class="cart">
+          <h2 class="cart-title">Seu Carrinho</h2>
+
+          <!-- CONTENT  -->
+          <div class="cart-content"></div>
+
+          <!-- TOTAL   -->
+          <div class="total">
+            <div class="total-title">Total</div>
+            <div class="total-price">$0</div>
+          </div>
+          <!-- BUY BUTTON  -->
+          <button type="button" class="btn-buy">Finalizar compra</button>
+          <!-- CART CLOSE  -->
+          <i class="bx bx-x" id="cart-close"></i>
+        </div>
+      </div>
+    </header>
+    <div class="container">
+      <h1>🔓 Cofre Aberto!</h1>
+      <br />
+      <p>Bem-vindo aos itens mais cobiçados do planeta!</p>
+      <br />
+      <style>
+        @import url("https://fonts.googleapis.com/css2?family=Lilita+One&display=swap");
+      </style>
+      <button onclick="voltar()">⬅️ Voltar</button>
+    </div>
+    <!-- SHOP SECTION  -->
+    <section class="shop container">
+      <!-- CONTENT  -->
+      <div class="shop-content">
+        <!-- BOX 1 -->
+        <div class="product-box">
+          <img src="escudo cofre.webp" alt="" class="product-img" />
+          <h2 class="product-title">Escudo Capitão América Set de Gravação Civil War </h2>
+          <span class="product-price">R$10.000,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+        <!-- BOX 2 -->
+        <div class="product-box">
+          <img src="armadura cofre.jpg" alt="" class="product-img" />
+          <h2 class="product-title">Iron Man MK7 From Set Marvel Studios</h2>
+          <span class="product-price">R$149.000,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+        <!-- BOX 3 -->
+         <div class="product-box">
+          <img src="OMNITRIX.png" alt="" class="product-img" />
+          <h2 class="product-title">OMNITRIX ORIGINAL FUNCIONAL</h2>
+          <span class="product-price">R$1.000.000,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+        <!-- BOX 4 -->
+        <div class="product-box">
+          <img src="ROUPA BB.jpg" alt="" class="product-img" />
+          <h2 class="product-title">MACACÃO JESSE E MR. WHITE FROM BREAKING BAD</h2>
+          <span class="product-price">R$4.300,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+        <!-- BOX 5 -->
+        <div class="product-box">
+          <img src="nimbus 2000.jpg" alt="" class="product-img" />
+          <h2 class="product-title">NIMBUS 2000 FROM A WIZARDING WORLD SET</h2>
+          <span class="product-price">$59,90</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+        <!-- BOX 6 -->
+        <div class="product-box">
+          <img src="luke sky sabre.webp" alt="" class="product-img" />
+          <h2 class="product-title">LUKE SKYWALKER LIGHT SABER FROM STAR WARS SET</h2>
+          <span class="product-price">R$ 13.000,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+        <!-- BOX 7 -->
+        <div class="product-box">
+          <img src="ESPADA ARYA STARK.jpg" alt="" class="product-img" />
+          <h2 class="product-title">Arya Stark's Sword from Set of GoT</h2>
+          <span class="product-price">R$5.800,90</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+        <!-- BOX 8 -->
+        <div class="product-box">
+          <img src="vara do dumbledore.webp" alt="" class="product-img" />
+          <h2 class="product-title">VARINHA DAS VARINHAS FROM WIZARDING WORLD</h2>
+          <span class="product-price">R$200.000,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+        <div class="product-box">
+          <img src="TUMBA DO DUMBLLEDORE.jpg" alt="" class="product-img" />
+          <h2 class="product-title">TUMBA DO DUMBLEDORE</h2>
+          <span class="product-price">R$10.000.000,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+        <div class="product-box">
+          <img src="luminariapomo.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Luminária Pomo de Ouro</h2>
+          <span class="product-price">$110,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+        <div class="product-box">
+          <img src="shenlong.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Luminária ShenLong</h2>
+          <span class="product-price">$220,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+        <div class="product-box">
+          <img src="charmanderdepoisdosuco.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Estatua Charmander Depois do Suco</h2>
+          <span class="product-price">$119,90</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+ 
+
+        <div class="product-box">
+          <img src="capacetedohome.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Capacete Homem de Ferro</h2>
+          <span class="product-price">$849,90</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+        <div class="product-box">
+          <img src="wolwiepool.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Quadro Wolvi & Pool Amor Eterno</h2>
+          <span class="product-price">$70,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+        <div class="product-box">
+          <img src="miranhafantasia.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Cosplay Homem Aranha</h2>
+          <span class="product-price">$154,99</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+        <div class="product-box">
+          <img src="Mjolnir.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Réplica Mjolnir</h2>
+          <span class="product-price">$310,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+        <div class="product-box">
+          <img src="hatsune miku.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Action Figure Hatsune Miku</h2>
+          <span class="product-price">$120,00</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+        <div class="product-box">
+          <img src="bunny girl.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Hot-Toy Bunny Girl</h2>
+          <span class="product-price">$209.99</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+        <div class="product-box">
+          <img src="gojo.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Action Figure Satoro Gojo</h2>
+          <span class="product-price">$110.5D </span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+
+        <div class="product-box">
+          <img src="lokizaogostoso.jpeg" alt="" class="product-img" />
+          <h2 class="product-title">Action Figure Loki</h2>
+          <span class="product-price">$110.5</span>
+          <i class="bx bx-shopping-bag add-cart"></i>
+        </div>
+      </div>
+    </section>
+    <script>
+      function voltar() {
+        window.location.href = "bethehero.html";
+      }
+    </script>
+ 
+  <script src="cofre.js"></script>
+  </body>
+</html>
